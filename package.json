@@ -12,6 +12,6 @@
   "dependencies": {
     "express": "^5.2.1",
     "express-handlebars": "^9.0.4",
-    "stripe": "^8.52.0"
+    "stripe": "^23.0.0"
   }
 }
